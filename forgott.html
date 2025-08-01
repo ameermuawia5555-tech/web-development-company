@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Forgot Password</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: sans-serif;
+      background-image: url(https://e0.pxfuel.com/wallpapers/149/259/desktop-wallpaper-web-development.jpg);
+      background-repeat: no-repeat;
+      background-size: cover;
+      min-height: 100vh;
+    }
+
+    /* ✅ Nav Styling */
+    nav {
+      background-color: rgb(11, 2, 54);
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .logo img {
+      height: 40px;
+      width: auto;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      flex-wrap: wrap;
+    }
+
+    nav ul li a {
+      padding: 10px 15px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 17px;
+      color: white;
+    }
+
+    nav ul li a:hover {
+      color: aqua;
+    }
+
+    /* ✅ Forgot Form Styling */
+    .hello {
+      width: 90%;
+      max-width: 400px;
+      margin: 100px auto;
+      padding: 46px;
+      border: 1px solid;
+      background-image: url(https://media.istockphoto.com/id/912299634/photo/computer-crime-concept.jpg?s=612x612&w=0&k=20&c=JOYSw69V4tr2hvnAt3HsOEbyXAoSXYulHrh8ifqqJXk=);
+      background-size: cover;
+      border-radius: 8px;
+    }
+
+    center {
+      color: white;
+      font-family: monospace;
+      font-size: 30px;
+      margin-bottom: 20px;
+    }
+
+    .fgt {
+      color: white;
+      font-family: serif;
+      font-size: 18px;
+    }
+
+    input[type="email"] {
+      width: 100%;
+      padding: 8px;
+      border-radius: 5px;
+      border: none;
+      margin-top: 5px;
+      font-size: 16px;
+    }
+
+    .bton {
+      margin-top: 20px;
+      background-color: rgb(4, 2, 75);
+      border: none;
+      border-radius: 5px;
+      padding: 10px 25px;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .bton:hover {
+      background-color: rgb(1, 9, 51);
+      transform: scale(1.05);
+    }
+
+    @media (max-width: 600px) {
+      center {
+        font-size: 24px;
+      }
+
+      nav {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      nav ul {
+        justify-content: center;
+        width: 100%;
+      }
+
+      nav ul li a {
+        padding: 10px;
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ✅ Nav with proper logo alignment -->
+  <nav>
+    <div class="logo">
+      <img src="imglogo/logo company.png" alt="Company Logo">
+    </div>
+    <ul>
+      <li><a href="home.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="index.html">Login</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ✅ Forgot Form -->
+  <div class="hello">
+    <form>
+      <center>FORGOT PASSWORD?</center>
+      <label class="fgt">Email Address</label>
+      <br />
+      <input type="email" placeholder="Enter your email address" required />
+      <br />
+      <button class="bton">Submit</button>
+    </form>
+  </div>
+
+</body>
+</html>

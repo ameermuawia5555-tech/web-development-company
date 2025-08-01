@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: sans-serif;
+      background-image: url(https://e0.pxfuel.com/wallpapers/398/350/desktop-wallpaper-nillia-webdesign-web-development-management.jpg);
+      background-repeat: no-repeat;
+      background-size: cover;
+      color: white;
+      padding-bottom: 50px;
+    }
+
+    nav {
+      background-color: rgb(11, 2, 54);
+      padding: 15px;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      justify-content: flex-end;
+      margin: 0;
+      padding: 0;
+      flex-wrap: wrap;
+    }
+
+    nav ul li a {
+      padding: 15px 20px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 17px;
+      color: white;
+    }
+
+    nav ul li a:hover {
+      color: aqua;
+    }
+
+    .logo {
+      position: absolute;
+      margin-top: -25px;
+    }
+
+    h1 {
+      text-align: center;
+      font-family: monospace;
+      font-size: 3rem;
+      margin: 40px 0 10px;
+    }
+
+    hr {
+      width: 80%;
+      margin: auto;
+      margin-bottom: 40px;
+    }
+
+    .about-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      padding: 20px;
+    }
+
+    .about-container img {
+      width: 90%;
+      max-width: 400px;
+      border-radius: 10px;
+      border: 2px solid rgb(2, 4, 80);
+    }
+
+    .about-text {
+      max-width: 600px;
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      line-height: 1.7;
+    }
+
+    .btn {
+      display: block;
+      margin: 40px auto 0;
+      background-color: rgb(11, 3, 77);
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      color: white;
+      padding: 12px 25px;
+      cursor: pointer;
+      font-weight: bold;
+      font-family: sans-serif;
+      transition: 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: rgb(1, 1, 46);
+      transform: scale(1.05);
+    }
+
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 2rem;
+      }
+
+      .about-text {
+        padding: 10px;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="home.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="index.html">Login</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <h1>About Us</h1>
+  <hr />
+
+  <div class="about-container">
+    <img src="https://media.istockphoto.com/id/912299634/photo/computer-crime-concept.jpg?s=612x612&w=0&k=20&c=JOYSw69V4tr2hvnAt3HsOEbyXAoSXYulHrh8ifqqJXk=" alt="About Image" />
+    <div class="about-text">
+      <p>
+        We are a dedicated team of web developers specializing in creating modern, responsive, and user-friendly websites. <br><br>
+        Our goal is to help clients build a strong digital presence that not only looks great but also functions seamlessly. Whether you're a startup or an established business, we approach every project with passion and integrity. <br><br>
+        With a passionate team of developers, designers, and digital strategists, we help startups, small businesses, and enterprises build powerful websites that reflect their identity and drive growth. Whether you're launching your first business website, redesigning an outdated one, or creating a full-fledged e-commerce platform, we bring your vision to life.
+      </p>
+    </div>
+  </div>
+
+  <button class="btn" onclick="window.location.href='home.html'">GO TO HOME</button>
+</body>
+</html>
